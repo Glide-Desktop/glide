@@ -23,6 +23,8 @@ repositories; until November 2026 it lived here, and that state is the tag
 | [glide-passwords](https://github.com/Glide-Desktop/glide-passwords) | `glide-passwords` |
 | [glide-settings](https://github.com/Glide-Desktop/glide-settings) | `glide-settings` |
 | [glide-phone-desktop](https://github.com/Glide-Desktop/glide-phone-desktop) | `glide-phone` |
+| [glide-flash](https://github.com/Glide-Desktop/glide-flash) | `glide-flash` |
+| [glide-logs](https://github.com/Glide-Desktop/glide-logs) | `glide-logs` |
 | [glide-icons](https://github.com/Glide-Desktop/glide-icons) | `glide-icon-theme` (based on Colloid) |
 
 ## Install on Arch Linux
