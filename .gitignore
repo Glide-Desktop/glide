@@ -1,12 +1,2 @@
 /out
 *.pkg.tar.*
-
-# Leftovers of the monorepo in a working copy that was checked out before the
-# split (target/, crates/, data/): not part of this repository.
-/target
-/crates/
-/data/
-/docs/
-AGENTS.md
-.geminirules
-/migrate-from-local.sh
