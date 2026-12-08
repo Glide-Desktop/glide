@@ -15,8 +15,10 @@ for pkg in ./*.pkg.tar.zst; do
     gpg --batch --yes --detach-sign -u "$GLIDE_SIGNING_FPR" --no-armor "$pkg"
 done
 
+# The CDN caches *.tar.zst for hours and the .sig not at all: a fresh query string
+# keeps a stale db from meeting a new signature.
 for f in glide.db.tar.zst glide.db.tar.zst.sig glide.files.tar.zst glide.files.tar.zst.sig; do
-    curl -fsSL "$REPO_URL/$f" -o "$f" || rm -f "$f"
+    curl -fsSL "$REPO_URL/$f?publish=$(date +%s)" -o "$f" || rm -f "$f"
 done
 if [ -f glide.db.tar.zst ] && [ -f glide.db.tar.zst.sig ]; then
     gpg --batch --verify glide.db.tar.zst.sig glide.db.tar.zst
